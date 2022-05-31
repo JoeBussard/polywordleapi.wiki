@@ -1,9 +1,3 @@
-Welcome to the polywordleapi wiki!
-
-# Endpoints
-
-These are the endpoints and the JSON you get in response.
-
 ### NEW GAME
 
 **URL:** `/v1/newgame` 
