@@ -1,6 +1,6 @@
-### NEW GAME
+### MAKE A NEW GAME
 
-**URL:** `/v1/newgame` 
+**URL:** `/v1/game` 
 
 **METHOD:** `POST`
 
@@ -14,7 +14,13 @@
     "game_uuid": "<string>"
 }`
 
-### GAME STATUS
+*or...*
+
+    {
+      "error":"<error message>"
+    }
+
+### CHECK GAME STATUS
 
 **URL:** `/v1/game/<uuid>` 
 
@@ -37,7 +43,13 @@
      }
     }
 
-### POST GUESS
+*or...*
+
+    {
+      "error":"<error message>"
+    }
+
+### GUESS A WORD
 
 **URL:** `/v1/game/<uuid>`
 
@@ -45,3 +57,14 @@
 
 **REQUEST BODY REQUIRES:** `JSON: {"guess":"<guess>"}` or `FORM-DATA: guess=<guess>`
 
+*Returns...*
+
+    {
+      "success": "<success message>"
+    }
+
+*or...*
+
+    {
+      "error": "<error message>"
+    }
