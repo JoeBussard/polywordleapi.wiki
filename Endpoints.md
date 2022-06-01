@@ -3,9 +3,9 @@
 
 **URL:** `/`
 
-**METHOD:** `[any]`
+**Method:** `[any]`
 
-*Returns...*
+**Response**
 
 `Polywordle is live at version /v1/`
 
@@ -14,19 +14,18 @@
 
 **URL:** `/v1/game` 
 
-**METHOD:** `POST`
+**Method:** `POST`
 
-**REQUEST BODY MAY INCLUDE:** `JSON: {"solution":"<solution>"}` or `FORM-DATA: solution=<solution>`
+**Required request params:** `JSON: {"solution":"<solution>"}` or `FORM-DATA: solution=<solution>`
 
-
-*Returns...*
+**Response**
 
 `
 {
     "game_uuid": "<string>"
 }`
 
-*or...*
+*or*
 
     {
       "error":"<error message>"
@@ -36,9 +35,9 @@
 
 **URL:** `/v1/game/<uuid>` 
 
-**METHOD:** `GET`
+**Method:** `GET`
 
-*Returns...*
+**Response**
 
     { 
      "uuid": "<string>",
@@ -55,7 +54,7 @@
      }
     }
 
-*or...*
+*or*
 
     {
       "error":"<error message>"
@@ -65,17 +64,17 @@
 
 **URL:** `/v1/game/<uuid>`
 
-**METHOD:** `POST`
+**Method:** `POST`
 
-**REQUEST BODY REQUIRES:** `JSON: {"guess":"<guess>"}` or `FORM-DATA: guess=<guess>`
+**Required request params:** `JSON: {"guess":"<guess>"}` or `FORM-DATA: guess=<guess>`
 
-*Returns...*
+**Response**
 
     {
       "success": "<success message>"
     }
 
-*or...*
+*or*
 
     {
       "error": "<error message>"
@@ -85,9 +84,9 @@
 
 **URL:** `/v1`
 
-**METHOD:** [any]
+**Method:** [any]
 
-*Returns...*
+**Response**
 
     {
       /v1/game, POST: "Start a new game. Include /solution/ in request to set solution.",
