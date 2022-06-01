@@ -1,3 +1,15 @@
+
+### PING SERVER
+
+**URL:** `/`
+
+**METHOD:** `[any]`
+
+*Returns...*
+
+`Polywordle is live at version /v1/`
+
+
 ### MAKE A NEW GAME
 
 **URL:** `/v1/game` 
@@ -67,4 +79,18 @@
 
     {
       "error": "<error message>"
+    }
+
+### LIST ENDPOINTS
+
+**URL:** `/v1`
+
+**METHOD:** [any]
+
+*Returns...*
+
+    {
+      /v1/game, POST: "Start a new game. Include /solution/ in request to set solution.",
+      /v1/game/<game_uuid>, POST: "Post a new guess - include /guess/ in request.",
+      /v1/game/<game_uuid>, GET: "Get the status of a given game."
     }
