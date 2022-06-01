@@ -1,5 +1,4 @@
-
-### Ping server
+## Ping server
 
 **URL:** `/`
 
@@ -10,7 +9,7 @@
 `Polywordle is live at version /v1/`
 
 
-### Make a new game
+## Make a new game
 
 **URL:** `/v1/game` 
 
@@ -31,7 +30,7 @@
       "error":"<error message>"
     }
 
-### Check game status
+## Check game status
 
 **URL:** `/v1/game/<uuid>` 
 
@@ -60,7 +59,7 @@
       "error":"<error message>"
     }
 
-### Guess a word
+## Guess a word
 
 **URL:** `/v1/game/<uuid>`
 
@@ -80,7 +79,7 @@
       "error": "<error message>"
     }
 
-### List endpoints
+## List endpoints
 
 **URL:** `/v1`
 
