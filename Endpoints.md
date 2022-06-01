@@ -15,7 +15,7 @@
 
 **Method:** `POST`
 
-**Optional request params:** `JSON: {"solution":"<solution>"}` or `FORM-DATA: solution=<solution>`
+**Optional request params:** `JSON: {"solution":"<solution>"}` or `form data: solution=<solution>`
 
 **Response**
 
@@ -64,7 +64,7 @@
 
 **Method:** `POST`
 
-**Required request params:** `JSON: {"guess":"<guess>"}` or `FORM-DATA: guess=<guess>`
+**Required request params:** `JSON: {"guess":"<guess>"}` or `form data: guess=<guess>`
 
 **Response**
 
