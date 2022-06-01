@@ -6,7 +6,7 @@
 
 **Response**
 
-`Polywordle is live at version /v1/`
+    Polywordle is live at version /v1/
 
 
 ## Make a new game
@@ -19,10 +19,9 @@
 
 **Response**
 
-`
-{
-    "game_uuid": "<string>"
-}`
+    {
+      "game_uuid": "<string>"
+    }
 
 *or*
 
