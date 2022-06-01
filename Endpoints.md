@@ -1,5 +1,5 @@
 
-### PING SERVER
+### Ping server
 
 **URL:** `/`
 
@@ -10,13 +10,13 @@
 `Polywordle is live at version /v1/`
 
 
-### MAKE A NEW GAME
+### Make a new game
 
 **URL:** `/v1/game` 
 
 **Method:** `POST`
 
-**Required request params:** `JSON: {"solution":"<solution>"}` or `FORM-DATA: solution=<solution>`
+**Optional request params:** `JSON: {"solution":"<solution>"}` or `FORM-DATA: solution=<solution>`
 
 **Response**
 
@@ -31,7 +31,7 @@
       "error":"<error message>"
     }
 
-### CHECK GAME STATUS
+### Check game status
 
 **URL:** `/v1/game/<uuid>` 
 
@@ -60,7 +60,7 @@
       "error":"<error message>"
     }
 
-### GUESS A WORD
+### Guess a word
 
 **URL:** `/v1/game/<uuid>`
 
@@ -80,7 +80,7 @@
       "error": "<error message>"
     }
 
-### LIST ENDPOINTS
+### List endpoints
 
 **URL:** `/v1`
 
